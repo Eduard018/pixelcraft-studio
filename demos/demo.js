@@ -1,0 +1,1 @@
+document.querySelectorAll("form").forEach(f=>f.addEventListener("submit",e=>{e.preventDefault();alert("Thanks! This is a portfolio concept demo. A live client form would send this enquiry to the business.");f.reset()}));
